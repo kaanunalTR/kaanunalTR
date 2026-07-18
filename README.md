@@ -8,3 +8,9 @@
 
 📫 kaanunal@hotmail.com
 🔗 linkedin.com/in/kaan-unal-turkish-translator
+
+## Featured Work
+
+- **Turkish Localization of i18next-browser-languagedetector**  
+  Full Turkish README translation for the popular JavaScript i18n library.  
+  [View in my fork](https://github.com/kaanunalTR/i18next-browser-languagedetector/blob/master/README.tr.md)
